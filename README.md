@@ -8,7 +8,7 @@ weight, relative density and friction angle or undrained shear strength
 and OCR.
 
 One sounding at a time. Maps, sections and the store of a site are in
-[soilprofile2d](https://github.com/maarten-betman/soilprofile2d).
+[soil-profile](https://github.com/maarten-betman/soil-profile).
 
 **State:** the numbers are checked by hand calculation and against each
 other, not yet against published soundings or another program. See
