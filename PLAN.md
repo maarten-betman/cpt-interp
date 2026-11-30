@@ -83,7 +83,7 @@ For the owner. The recommendation is in use until answered.
 
 Everything about more than one sounding (locations, sections, the
 correlation of layers, the Parquet store, the web UI) was moved to
-`soilprofile2d`.
+`soil-profile`.
 
 ## WP1 Validation against published soundings
 
@@ -164,7 +164,7 @@ peat rule on soundings of WP1.
 - Correlations behind a trait, as the constitutive models of
   isotache1d, when there are more than one for the same parameter
 
-## WP6 Hand-over to soilprofile2d, isotache1d and slipplane2d
+## WP6 Hand-over to soil-profile, isotache1d and slipplane2d
 
 What the other packages need from a sounding, as a documented result
 type and a file: per layer its top and base as depth and as level, its
@@ -176,7 +176,7 @@ any confidence: the file must say what is an estimate and leave out
 what cannot be estimated.
 
 Tests: the file of the example read back; a round trip through
-`soilprofile2d` once it reads it.
+`soil-profile` once it reads it.
 
 ## WP7 Python bindings
 
@@ -204,7 +204,7 @@ Every number in a page comes from a script in the repository.
 WP1 first: until it is done no number of this package has been
 checked against anything outside it. WP2 can run beside it and feeds
 it soundings. WP4 and WP5 need the cases of WP1 to be judged. WP6 is
-fixed together with the first work package of `soilprofile2d` that
+fixed together with the first work package of `soil-profile` that
 reads it. WP3, WP7 and WP8 are independent.
 
 ## Before a reference value goes into a test

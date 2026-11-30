@@ -9,7 +9,8 @@ parameters per layer.
 The package is about one sounding at a time. Everything that puts
 soundings in space (locations on a map, section lines, connecting layers
 between soundings, the Parquet store, the web UI) lives in the separate
-package `soilprofile2d`, which depends on this one. Do not bring it back.
+package [soil-profile](https://github.com/maarten-betman/soil-profile),
+which depends on this one. Do not bring it back.
 
 The roadmap is in `PLAN.md`. Work through it one work package at a time.
 
@@ -49,7 +50,7 @@ Cargo workspace, as isotache1d and slipplane2d.
   - `src/layers.rs`   `build_layers`: runs of equal zone, thin layers
     merged
   - `src/output.rs`   the layer table as text, readings and layers as
-    CSV (standard library only; `soilprofile2d` uses these too)
+    CSV (standard library only; `soil-profile` uses these too)
   - `src/error.rs`    `Error::{Io, InvalidInput}` and the validation
     helpers
   - `tests/validation.rs`   one test per rule that refuses input
@@ -182,4 +183,4 @@ from that.
   data.
 - Nothing about more than one sounding goes into this package: no
   coordinates beyond what the file states, no sections, no store, no
-  server. That is `soilprofile2d`.
+  server. That is `soil-profile`.
